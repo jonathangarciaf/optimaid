@@ -87,19 +87,19 @@ See
 Co-founder
 
 <!-- @26 h3 -->
-Tilman Brück
+[Tilman Brück](https://www.hu-berlin.de/en/people-detail-page/prof-dr-tilman-brueck)
 
 <!-- @27 p -->
-Professor of Economic Development and Food Security at Humboldt-University of Berlin and director of the Zero Hunger Lab. Founder and director of ISDC, the International Security and Development Center. He has led many impact evaluations in conflict-affected and humanitarian settings, co-founded the Households in Conflict Network, and advises FAO, IFAD and WFP. DPhil in economics, University of Oxford.
+Member of the Steering Committee of the UN High-Level Panel of Experts on Food Security and Nutrition (HLPE-FSN, 2025–2027). Professor of Economic Development and Food Security at Humboldt University of Berlin and director of the Zero Hunger Lab. Founder and director of ISDC, the International Security and Development Center. He has led many impact evaluations in conflict-affected and humanitarian settings, co-founded the Households in Conflict Network, and advises FAO, IFAD and WFP. DPhil in economics, University of Oxford.
 
 <!-- @28 p -->
 Co-founder
 
 <!-- @29 h3 -->
-Jonathan García Fuentes
+[Jonathan García Fuentes](https://jonathangarciaf.github.io/)
 
 <!-- @30 p -->
-Development economist working on food security, conflict and humanitarian food assistance. Ph.D. researcher at Humboldt-University of Berlin, Research Fellow at the Zero Hunger Lab, and affiliated researcher at ISDC and CIDER, Cornell University. Before his Ph.D., he worked for the World Food Programme in Nicaragua, Mozambique and Sudan, and in its regional offices in Panama and Johannesburg.
+Development economist working on food security, conflict and humanitarian assistance. He is a Ph.D. researcher at Humboldt University of Berlin, a Research Fellow at the Zero Hunger Lab, and an affiliated researcher at CIDER at Cornell University and ISDC. He brings more than eight years of experience with the World Food Programme, including regional advisory roles in Southern Africa and Latin America and country-office work in Mozambique, Sudan and Nicaragua. His research uses large-scale randomized controlled trials to optimize the targeting and design of humanitarian assistance, including transfer amounts and how support aligns with recipients’ preferences, in collaboration with WFP’s Office of Evaluation, the World Bank’s DIME and other partners.
 
 <!-- @31 p -->
 03
