@@ -23,40 +23,40 @@ Three advantages that compound: together they let us design, target and test ass
 
 
 <!-- @5 h2 -->
-The largest collection of crisis-setting microdata
+The largest collection of household microdata from crisis settings
 
 <!-- @6 p -->
-Data no one else has, in one place.
+Evidence from across crises, brought together to improve assistance.
 
 <!-- @7 p -->
-We hold **the largest collection of household microdata from crisis settings**, built over years of field studies and partnerships. Most models used to target and design assistance are trained on data from stable countries, or on a single survey. Ours learn from household data collected inside crises, before and after assistance, across programs and countries, and harmonized so it can be pooled.
+Our collection brings together years of field research and partnerships. It captures how households live, how shocks affect them, what support they value and what assistance achieves. Harmonized across programmes and countries, these data allow our models to learn from multiple crisis settings rather than a single survey.
 
 <!-- @8 h3 -->
 What makes it unique
 
 <!-- @9 li -->
-**Scale:** the largest pooled collection of crisis-setting microdata. **Setting:** collected where the most vulnerable live and where assistance takes place, across multiple crises: conflict, displacement and climate shocks
+**Scale and coverage:** household data spanning conflict, displacement and climate shocks, collected where assistance is needed and delivered.
 
 <!-- @10 li -->
-Impact-evaluation data from before and after assistance, so models learn what works and not only who is poor
+**Evidence on impact:** evaluations with data from before and after assistance, helping models estimate what works, for whom and under which conditions.
 
 <!-- @11 li -->
-Choice experiments on what recipients themselves value
+**Needs and preferences:** assessments and research capturing households’ circumstances, priorities and preferences for support.
 
 <!-- @12 li -->
-Partner and own-study data that is not publicly available, combined with free public surveys
+**Access and depth:** non-public data from our studies and partnerships, combined with public surveys in one harmonized repository.
 
 <!-- @13 h3 -->
 Why it matters
 
 <!-- @14 li -->
-Models are trained in the settings where they will be used
+**Grounded in crisis settings:** models learn from households facing the conditions they are designed to address.
 
 <!-- @15 li -->
-Predictions can be checked against measured outcomes, not assumptions
+**Tested against evidence:** predictions can be checked against observed outcomes and measured impacts.
 
 <!-- @16 li -->
-Hard to replicate: it took years of field studies and partnerships to build
+**Built over years:** field research, trusted partnerships and access to non-public data create a foundation that is difficult to replicate.
 
 <!-- @17 h3 -->
 See
