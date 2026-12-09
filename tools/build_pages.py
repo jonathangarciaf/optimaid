@@ -381,6 +381,14 @@ def main():
         if "dd-btn" not in s.split("</header>", 1)[1]:  # add dropdown script once
             s = s.replace("</body>", DD_SCRIPT + "\n</body>", 1)
         p.write_text(s, encoding="utf-8")
+    # cache-bust the stylesheet so visitors get new styles right after a push
+    import hashlib
+    v = hashlib.sha1((ROOT / "styles.css").read_bytes()).hexdigest()[:8]
+    for f in ROOT.glob("*.html"):
+        t = f.read_text(encoding="utf-8")
+        t2 = re.sub(r'href="styles\.css(\?v=[0-9a-f]+)?"', f'href="styles.css?v={v}"', t)
+        if t2 != t:
+            f.write_text(t2, encoding="utf-8")
 
 
 if __name__ == "__main__":
