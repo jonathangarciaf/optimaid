@@ -290,3 +290,9 @@ footer a { color: #fff; }
   .proc .ps:nth-child(4)::after, .proc .ps:nth-child(5)::after { content: "←"; right: auto; left: -28px; }
 }
 .proc-loop { text-align: left; }
+/* How it works: diagram */
+.hw-scroll { overflow-x: auto; margin-top: 8px; }
+.hw-scroll > * { min-width: 900px; }
+.hw-svg { display: block; width: 100%; height: auto; }
+.hw-caps { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0 14px; margin-top: 2px; }
+.hw-caps p { margin: 0; font-size: 14px; line-height: 1.45; color: var(--body); text-align: center; padding: 0 6px; }
