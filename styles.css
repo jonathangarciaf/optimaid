@@ -296,3 +296,5 @@ footer a { color: #fff; }
 .hw-svg { display: block; width: 100%; height: auto; }
 .hw-caps { display: grid; grid-template-columns: repeat(6, 1fr); gap: 0 14px; margin-top: 2px; }
 .hw-caps p { margin: 0; font-size: 14px; line-height: 1.45; color: var(--body); text-align: center; padding: 0 6px; }
+.callout { max-width: 760px; margin: 20px 0 0; padding: 14px 20px; border-left: 4px solid var(--accent); background: var(--card); border-radius: 0 6px 6px 0; font-size: 17px; line-height: 1.5; color: var(--ink); }
+.callout b { font-weight: 600; }
