@@ -90,7 +90,7 @@ Co-founder
 [Tilman Brück](https://www.hu-berlin.de/en/people-detail-page/prof-dr-tilman-brueck)
 
 <!-- @27 p -->
-Member of the Steering Committee of the UN High-Level Panel of Experts on Food Security and Nutrition (HLPE-FSN, 2025–2027). Professor of Economic Development and Food Security at Humboldt University of Berlin and director of the Zero Hunger Lab. Founder and director of ISDC, the International Security and Development Center. He has led many impact evaluations in conflict-affected and humanitarian settings, co-founded the Households in Conflict Network, and advises FAO, IFAD and WFP. DPhil in economics, University of Oxford.
+Member of the Steering Committee of the UN High-Level Panel of Experts on Food Security and Nutrition. Professor of Economic Development and Food Security at Humboldt University of Berlin and director of the Zero Hunger Lab. Founder and director of ISDC, the International Security and Development Center. He has led many impact evaluations in conflict-affected and humanitarian settings, co-founded the Households in Conflict Network, and advises FAO, IFAD and WFP. DPhil in economics, University of Oxford.
 
 <!-- @28 p -->
 Co-founder
