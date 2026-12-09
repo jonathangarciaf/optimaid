@@ -6,7 +6,7 @@
 <title>OptimAid · What: Transfer design</title>
 <meta name="description" content="How much each household gets, in what form, and what people value, tested before a pilot.">
 <link rel="icon" type="image/png" href="brand/favicon-v4.png">
-<link rel="stylesheet" href="styles.css?v=5f65841a">
+<link rel="stylesheet" href="styles.css?v=756351c1">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -14,7 +14,8 @@
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="index.html"><img src="brand/logo-v4.png" alt="" width="48" height="48">OptimAid</a>
-    <nav class="nav-links" aria-label="Main">
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Menu"><span></span></button>
+    <nav class="nav-links" id="main-nav" aria-label="Main">
       <div class="dd">
         <button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-solutions" aria-current="page">Solutions <span aria-hidden="true">▾</span></button>
         <div class="dd-panel" id="dd-solutions">
@@ -171,6 +172,13 @@
   btn.addEventListener('click', e => { e.stopPropagation(); set(!dd.classList.contains('open')); });
   document.addEventListener('click', e => { if (!dd.contains(e.target)) set(false); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') { set(false); btn.focus(); } });
+  const nav = document.querySelector('.nav'), mb = document.querySelector('.menu-btn');
+  if (!mb) return;
+  const menu = open => { nav.classList.toggle('menu-open', open); mb.setAttribute('aria-expanded', open); };
+  mb.addEventListener('click', e => { e.stopPropagation(); menu(!nav.classList.contains('menu-open')); });
+  nav.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => { menu(false); set(false); }));
+  document.addEventListener('click', e => { if (!nav.contains(e.target)) menu(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') menu(false); });
 })();
 </script>
 </body>

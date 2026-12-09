@@ -6,7 +6,7 @@
 <title>OptimAid · Why us</title>
 <meta name="description" content="Three advantages that compound: together they let us design, target and test assistance faster and at lower cost, so savings reach more people.">
 <link rel="icon" type="image/png" href="brand/favicon-v4.png">
-<link rel="stylesheet" href="styles.css?v=5f65841a">
+<link rel="stylesheet" href="styles.css?v=756351c1">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -14,7 +14,8 @@
 <header class="nav">
   <div class="wrap">
     <a class="brand" href="index.html"><img src="brand/logo-v4.png" alt="" width="48" height="48">OptimAid</a>
-    <nav class="nav-links" aria-label="Main">
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Menu"><span></span></button>
+    <nav class="nav-links" id="main-nav" aria-label="Main">
       <div class="dd">
         <button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-solutions">Solutions <span aria-hidden="true">▾</span></button>
         <div class="dd-panel" id="dd-solutions">
@@ -70,11 +71,24 @@
         <p class="pidx">01</p>
         <div>
           <h2>The largest collection of crisis-setting microdata</h2>
-          <p class="pq">Data no one else has in one place.</p>
-          <p class="psum">Household microdata from our partners, our own studies and free public sources, harmonized into one repository.</p>
+          <p class="pq">Data no one else has, in one place.</p>
+          <p class="psum">We hold <strong>the largest collection of household microdata from crisis settings</strong>, built over years of field studies and partnerships. Most models used to target and design assistance are trained on data from stable countries, or on a single survey. Ours learn from household data collected inside crises, before and after assistance, across programs and countries, and harmonized so it can be pooled.</p>
         </div>
       </div>
       <div class="pgrid">
+        <div class="pbox"><h3>What makes it unique</h3>
+          <ul>
+            <li><strong>Scale:</strong> the largest pooled collection of crisis-setting microdata. <strong>Setting:</strong> collected where the most vulnerable live and where assistance takes place, across multiple crises: conflict, displacement and climate shocks</li>
+            <li>Impact-evaluation data from before and after assistance, so models learn what works and not only who is poor</li>
+            <li>Choice experiments on what recipients themselves value</li>
+            <li>Partner and own-study data that is not publicly available, combined with free public surveys</li>
+          </ul></div>
+        <div class="pbox"><h3>Why it matters</h3>
+          <ul>
+            <li>Models are trained in the settings where they will be used</li>
+            <li>Predictions can be checked against measured outcomes, not assumptions</li>
+            <li>Hard to replicate: it took years of field studies and partnerships to build</li>
+          </ul></div>
         <div class="pbox"><h3>See</h3>
           <ul>
             <li><a href="data.html">Our data</a></li>
@@ -135,6 +149,13 @@
   btn.addEventListener('click', e => { e.stopPropagation(); set(!dd.classList.contains('open')); });
   document.addEventListener('click', e => { if (!dd.contains(e.target)) set(false); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') { set(false); btn.focus(); } });
+  const nav = document.querySelector('.nav'), mb = document.querySelector('.menu-btn');
+  if (!mb) return;
+  const menu = open => { nav.classList.toggle('menu-open', open); mb.setAttribute('aria-expanded', open); };
+  mb.addEventListener('click', e => { e.stopPropagation(); menu(!nav.classList.contains('menu-open')); });
+  nav.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => { menu(false); set(false); }));
+  document.addEventListener('click', e => { if (!nav.contains(e.target)) menu(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') menu(false); });
 })();
 </script>
 </body>

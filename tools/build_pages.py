@@ -125,7 +125,8 @@ def header(current):
     return f'''<header class="nav">
   <div class="wrap">
     <a class="brand" href="index.html"><img src="brand/logo-v4.png" alt="" width="48" height="48">OptimAid</a>
-    <nav class="nav-links" aria-label="Main">
+    <button type="button" class="menu-btn" aria-expanded="false" aria-controls="main-nav" aria-label="Menu"><span></span></button>
+    <nav class="nav-links" id="main-nav" aria-label="Main">
       <div class="dd">
         <button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-solutions"{sol_cur}>Solutions <span aria-hidden="true">▾</span></button>
         <div class="dd-panel" id="dd-solutions">
@@ -151,6 +152,13 @@ DD_SCRIPT = '''<script>
   btn.addEventListener('click', e => { e.stopPropagation(); set(!dd.classList.contains('open')); });
   document.addEventListener('click', e => { if (!dd.contains(e.target)) set(false); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') { set(false); btn.focus(); } });
+  const nav = document.querySelector('.nav'), mb = document.querySelector('.menu-btn');
+  if (!mb) return;
+  const menu = open => { nav.classList.toggle('menu-open', open); mb.setAttribute('aria-expanded', open); };
+  mb.addEventListener('click', e => { e.stopPropagation(); menu(!nav.classList.contains('menu-open')); });
+  nav.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => { menu(false); set(false); }));
+  document.addEventListener('click', e => { if (!nav.contains(e.target)) menu(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') menu(false); });
 })();
 </script>'''
 
@@ -310,9 +318,16 @@ PAGES = [
      "h1": "Data, expertise and methods, combined in one place",
      "lead": "Three advantages that compound: together they let us design, target and test assistance faster and at lower cost, so savings reach more people.",
      "blocks": [
-        ("01", "The largest collection of crisis-setting microdata", "Data no one else has in one place.",
-         "Household microdata from our partners, our own studies and free public sources, harmonized into one repository.",
-         [("See", ['<a href="data.html">Our data</a>'])]),
+        ("01", "The largest collection of crisis-setting microdata", "Data no one else has, in one place.",
+         "Most models used to target and design assistance are trained on data from stable countries, or on a single survey. Ours learn from household data collected inside crises, before and after assistance, across programs and countries, and harmonized so it can be pooled.",
+         [("What makes it unique", ["Collected where assistance happens: in conflict, displacement and climate shocks",
+                                    "Impact-evaluation data from before and after assistance, so models learn what works and not only who is poor",
+                                    "Choice experiments on what recipients themselves value",
+                                    "Partner and own-study data that is not publicly available, combined with free public surveys"]),
+          ("Why it matters", ["Models are trained in the settings where they will be used",
+                              "Predictions can be checked against measured outcomes, not assumptions",
+                              "Hard to replicate: it took years of field studies and partnerships to build"]),
+          ("See", ['<a href="data.html">Our data</a>'])]),
         ("02", "World-class expertise", "Years in the field.",
          "Food security, conflict, and the design and targeting of humanitarian assistance, from impact evaluations run with WFP, FAO, IFAD and the World Bank.",
          [("See", ['<a href="evidence.html">Evidence</a>'])], "", FOUNDERS),
@@ -381,6 +396,9 @@ def main():
         if "dd-btn" not in s.split("</header>", 1)[1]:  # add dropdown script once
             s = s.replace("</body>", DD_SCRIPT + "\n</body>", 1)
         p.write_text(s, encoding="utf-8")
+    # page text lives in content/*.md (see tools/site_text.py); it overrides the text above
+    import site_text
+    site_text.apply()
     # cache-bust the stylesheet so visitors get new styles right after a push
     import hashlib
     v = hashlib.sha1((ROOT / "styles.css").read_bytes()).hexdigest()[:8]
