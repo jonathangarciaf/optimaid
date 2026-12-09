@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evidence · OptimAid</title>
+<meta name="description" content="Field experiments and choice experiments on the targeting, design and timing of humanitarian assistance in the DRC, Lebanon and Afghanistan.">
+<link rel="icon" type="image/svg+xml" href="brand/logo-K.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="brand/logo-K.svg" alt="" width="40" height="40">OptimAid</a>
+    <nav class="nav-links" aria-label="Main">
+      <div class="dd">
+        <button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-solutions">Solutions <span aria-hidden="true">▾</span></button>
+        <div class="dd-panel" id="dd-solutions">
+          <p class="dd-title">AI for optimizing humanitarian assistance</p>
+          <div class="dd-cols">
+          <div>
+            <p class="dd-q"><a href="who.html">Who · Targeting</a></p>
+            <ul>
+            <li><a href="who.html#data-driven">Data-driven targeting</a></li>
+            <li><a href="who.html#geo">Geo-targeting</a></li>
+            <li><a href="who.html#community">Simulated community targeting</a></li>
+            <li><a href="who.html#impact">Impact-based targeting</a></li>
+            <li><a href="who.html#forward">Forward-looking targeting</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="dd-q"><a href="what.html">What · Transfer design</a></p>
+            <ul>
+            <li><a href="what.html#size">Transfer size</a></li>
+            <li><a href="what.html#modality">Modality</a></li>
+            <li><a href="what.html#preferences">Simulated respondents</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="dd-q"><a href="when.html">When · Timing</a></p>
+            <ul>
+            <li><a href="when.html#timing">Timing</a></li>
+            <li><a href="when.html#frequency">Frequency</a></li>
+            <li><a href="when.html#duration">Duration and exit</a></li>
+            </ul>
+          </div>
+          </div>
+        </div>
+      </div>
+      <a href="data.html">Our data</a>
+      <a href="models.html">Frontier models</a>
+      <a href="evidence.html" aria-current="page">Evidence</a>
+      <a href="why.html">Why us</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap">
+  <div class="page-head">
+    <p class="eyebrow">Evidence</p>
+    <h1>The studies behind our approach</h1>
+    <p class="lead">Randomized trials and choice experiments on who receives humanitarian assistance, what they receive and when. Each study shows its status, so it is clear which results are published and which are still under review.</p>
+    <div class="filters" role="group" aria-label="Filter studies by decision">
+      <button type="button" aria-pressed="true" data-f="all">All</button>
+      <button type="button" aria-pressed="false" data-f="who">Who</button>
+      <button type="button" aria-pressed="false" data-f="what">What</button>
+      <button type="button" aria-pressed="false" data-f="when">When</button>
+    </div>
+  </div>
+
+  <div class="studies">
+
+    <article class="study" id="drc-targeting" data-tags="who">
+      <div>
+        <span class="badge pub">WFP report</span><span class="badge">Working paper</span>
+        <h2>Machine learning versus community-based targeting: experimental evidence from the DRC</h2>
+        <p class="authors">Felipe A. Dunsch, <b>Jonathan García Fuentes</b>, Andrea Guariso, Jonas Heirman, Marcus Holmlund and Kristen McCollum</p>
+        <p class="finding">A cluster-randomized trial in Tanganyika Province compared data-driven targeting (PMT Plus) with targeting by local community committees. <b>Community-based targeting reduced coverage by 11 percentage points without compromising precision or welfare.</b> Satisfaction, social cohesion and perceived insecurity did not differ between the two. A more conflict-sensitive community approach could help expand coverage under funding constraints.</p>
+        <p class="links"><a href="https://www.wfp.org/publications/community-based-versus-data-driven-targeting-experimental-evidence-drc" target="_blank" rel="noopener">Read the report</a><a href="https://wfp-evaluation.medium.com/optimizing-targeting-of-humanitarian-food-assistance-in-the-drc-precision-and-coverage-29c6d39d2ee9" target="_blank" rel="noopener">Blog</a><a href="https://www.povertyactionlab.org/blog/7-21-25/evidence-effect-evidence-action-conflict-and-crisis" target="_blank" rel="noopener">J-PAL coverage</a></p>
+      </div>
+      <dl class="meta">
+        <dt>Decision</dt><dd>Who (targeting)</dd>
+        <dt>Design</dt><dd>Cluster-randomized trial</dd>
+        <dt>Partner</dt><dd>World Food Programme</dd>
+        <dt>Country</dt><dd>Democratic Republic of the Congo</dd>
+        <dt>Outcomes</dt><dd class="tags"><span>Precision</span><span>Coverage</span><span>Welfare</span><span>Legitimacy</span><span>Social cohesion</span></dd>
+      </dl>
+    </article>
+
+    <article class="study" id="lebanon" data-tags="who when">
+      <div>
+        <span class="badge pub">WFP report</span><span class="badge">Working paper</span>
+        <h2>When humanitarian assistance fades out: experimental evidence from a nationwide program in Lebanon</h2>
+        <p class="authors">Ghassan Baliki, Micah Cruz, Felipe A. Dunsch, <b>Jonathan García Fuentes</b>, Andrea Guariso, Jonas Heirman and Dorothe Weiffen</p>
+        <p class="finding">When a nationwide food assistance program shrank from about 60,000 to 25,000 households in 2024, the full beneficiary population was randomized across four prioritization methods, which disagreed for 61% of households.</p>
+        <ul class="findings">
+          <li><b>Losing assistance hurt:</b> households spent more on food themselves but still suffered persistent drops in food security, psychological well-being and trust in aid agencies.</li>
+          <li><b>A six-month transition</b> shifted spending before exit and softened short-run trust losses, but did not prevent later losses.</li>
+          <li><b>No single targeting method dominated;</b> combining them identified the households most in need better.</li>
+        </ul>
+        <p class="links"><a href="https://docs.wfp.org/api/documents/WFP-0000173970/download/" target="_blank" rel="noopener">Read the report</a></p>
+      </div>
+      <dl class="meta">
+        <dt>Decision</dt><dd>Who (targeting) · When (duration and exit)</dd>
+        <dt>Design</dt><dd>Population-wide randomization, administrative data and two survey rounds (6,400 households)</dd>
+        <dt>Partner</dt><dd>World Food Programme</dd>
+        <dt>Country</dt><dd>Lebanon</dd>
+        <dt>Outcomes</dt><dd class="tags"><span>Food security</span><span>Well-being</span><span>Trust</span><span>Targeting</span></dd>
+      </dl>
+    </article>
+
+    <article class="study" id="drc-transfer-value" data-tags="what">
+      <div>
+        <span class="badge">Working paper</span>
+        <h2>Optimizing transfer value in humanitarian food assistance: welfare and community impacts from the DRC</h2>
+        <p class="authors"><b>Jonathan García Fuentes</b> and Aysha Twose</p>
+        <p class="finding">A pilot randomized how transfer values were set across distribution points: vulnerability-based ration cuts, a 27% cash increase for the most vulnerable, and transfers adjusted for household economies of scale.</p>
+        <ul class="findings">
+          <li><b>Adjusting for economies of scale</b> instead of prorating by household size gave similar welfare outcomes and cut costs by 16%, creating scope to reach more people.</li>
+          <li><b>Switching from in-kind food to cash</b> delivered larger welfare gains at lower cost (Food Consumption Score +0.45 SD).</li>
+          <li><b>Differentiated food rations raised reported tensions</b>, while differentiated cash did not. Ration cuts lowered food consumption sharply, and women bore greater losses.</li>
+        </ul>
+      </div>
+      <dl class="meta">
+        <dt>Decision</dt><dd>What (size and modality)</dd>
+        <dt>Design</dt><dd>Randomized assignment of distribution points</dd>
+        <dt>Country</dt><dd>Democratic Republic of the Congo</dd>
+        <dt>Outcomes</dt><dd class="tags"><span>Food consumption</span><span>Dietary diversity</span><span>Cost</span><span>Tensions</span></dd>
+      </dl>
+    </article>
+
+    <article class="study" id="dce-drc-afg" data-tags="what who when">
+      <div>
+        <span class="badge">Working paper</span>
+        <h2>Beneficiaries’ preferences for humanitarian food assistance and targeting amid aid cuts: evidence from the DRC and Afghanistan</h2>
+        <p class="authors">Felipe A. Dunsch, <b>Jonathan García Fuentes</b>, Jonas Heirman and Heng Zhu</p>
+        <p class="finding">A conjoint experiment elicited preferences over modality, frequency, recipient and targeting method. <b>Modality was the strongest driver of choices, and cash in hand was preferred at every site.</b></p>
+        <ul class="findings">
+          <li>In the DRC, mobile money carried a penalty of about 30% of the transfer, and a woman recipient a 48% premium.</li>
+          <li>Community-based targeting was dispreferred at all three sites, with a 69% penalty in the DRC.</li>
+          <li>Preferences differed sharply by setting, so design has to fit the context.</li>
+        </ul>
+      </div>
+      <dl class="meta">
+        <dt>Decision</dt><dd>What (modality, preferences) · Who · When (frequency)</dd>
+        <dt>Design</dt><dd>Discrete choice (conjoint) experiment with randomized exposure</dd>
+        <dt>Countries</dt><dd>DRC, Afghanistan</dd>
+        <dt>Outcomes</dt><dd class="tags"><span>Willingness to pay</span><span>Modality</span><span>Targeting</span></dd>
+      </dl>
+    </article>
+
+    <article class="study" id="dce-gender" data-tags="what when">
+      <div>
+        <span class="badge">Working paper</span>
+        <h2>Gendered and intra-household preferences for assistance among subsistence farmers in the DRC</h2>
+        <p class="authors">Felipe A. Dunsch, <b>Jonathan García Fuentes</b>, Jonas Heirman and Jennifer Waidler</p>
+        <p class="finding">A conjoint experiment that simulates aid cuts compares matched men and women in the same household. <b>Both strongly prefer cash, especially cash in hand.</b> Men value immediate transfers more, while women value lean-season support more.</p>
+        <ul class="findings">
+          <li>Partners chose different packages in about one third of scenarios.</li>
+          <li>Disagreement was lower in households with stronger social cohesion, higher trust and more male engagement in care work.</li>
+        </ul>
+      </div>
+      <dl class="meta">
+        <dt>Decision</dt><dd>What (preferences) · When (timing)</dd>
+        <dt>Design</dt><dd>Conjoint experiment, matched spouses</dd>
+        <dt>Country</dt><dd>Democratic Republic of the Congo</dd>
+        <dt>Outcomes</dt><dd class="tags"><span>Willingness to pay</span><span>Gender</span><span>Intra-household</span></dd>
+      </dl>
+    </article>
+
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year"></span> OptimAid</span>
+  </div>
+</footer>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+document.querySelectorAll('.filters button').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.filters button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  const f = b.dataset.f;
+  document.querySelectorAll('.study').forEach(s => { s.hidden = f !== 'all' && !s.dataset.tags.split(' ').includes(f); });
+}));
+</script>
+<script>
+(function () {
+  const btn = document.querySelector('.dd-btn'), dd = btn.parentElement;
+  const set = open => { dd.classList.toggle('open', open); btn.setAttribute('aria-expanded', open); };
+  btn.addEventListener('click', e => { e.stopPropagation(); set(!dd.classList.contains('open')); });
+  document.addEventListener('click', e => { if (!dd.contains(e.target)) set(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') { set(false); btn.focus(); } });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OptimAid · Who: Targeting</title>
+<meta name="description" content="Five AI products: households, areas and communities first; then where assistance has the most impact; then who will be in need next. Every model is validated before it is used.">
+<link rel="icon" type="image/svg+xml" href="brand/logo-K.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="brand/logo-K.svg" alt="" width="40" height="40">OptimAid</a>
+    <nav class="nav-links" aria-label="Main">
+      <div class="dd">
+        <button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-solutions" aria-current="page">Solutions <span aria-hidden="true">▾</span></button>
+        <div class="dd-panel" id="dd-solutions">
+          <p class="dd-title">AI for optimizing humanitarian assistance</p>
+          <div class="dd-cols">
+          <div>
+            <p class="dd-q"><a href="who.html">Who · Targeting</a></p>
+            <ul>
+            <li><a href="who.html#data-driven">Data-driven targeting</a></li>
+            <li><a href="who.html#geo">Geo-targeting</a></li>
+            <li><a href="who.html#community">Simulated community targeting</a></li>
+            <li><a href="who.html#impact">Impact-based targeting</a></li>
+            <li><a href="who.html#forward">Forward-looking targeting</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="dd-q"><a href="what.html">What · Transfer design</a></p>
+            <ul>
+            <li><a href="what.html#size">Transfer size</a></li>
+            <li><a href="what.html#modality">Modality</a></li>
+            <li><a href="what.html#preferences">Simulated respondents</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="dd-q"><a href="when.html">When · Timing</a></p>
+            <ul>
+            <li><a href="when.html#timing">Timing</a></li>
+            <li><a href="when.html#frequency">Frequency</a></li>
+            <li><a href="when.html#duration">Duration and exit</a></li>
+            </ul>
+          </div>
+          </div>
+        </div>
+      </div>
+      <a href="data.html">Our data</a>
+      <a href="models.html">Frontier models</a>
+      <a href="evidence.html">Evidence</a>
+      <a href="why.html">Why us</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap">
+  <div class="page-head">
+    <p class="eyebrow">Who · Targeting</p>
+    <h1>Who receives assistance</h1>
+    <p class="lead">Five AI products: households, areas and communities first; then where assistance has the most impact; then who will be in need next. Every model is validated before it is used.</p>
+    <div class="principles"><span>Validation comes first</span><span>Built on crisis-setting microdata</span><span>Tested before it is used</span></div>
+  </div>
+  <div class="products">
+    <article class="product" id="data-driven">
+      <div class="ptop">
+        <p class="pidx">01</p>
+        <div>
+          <h2>Data-driven targeting</h2>
+          <p class="pq">Which households, and how vulnerable?</p>
+          <p class="psum">Proxy means tests, profiling and scorecards trained with frontier models on the largest ensemble of crisis-setting microdata.</p>
+        </div>
+      </div>
+      <div class="pgrid">
+        <div class="pbox"><h3>How it is built</h3>
+          <ol>
+            <li>Train proxy means tests, profiling and scorecards with frontier models</li>
+            <li>Keep the questionnaire short and cheap to collect</li>
+          </ol></div>
+        <div class="pbox"><h3>How it is validated</h3>
+          <ul>
+            <li>Develop and test models to minimize inclusion and exclusion errors, on held-out data and new settings</li>
+          </ul></div>
+        <div class="pbox"><h3>How it stays current</h3>
+          <ul>
+            <li>Retrain as new data arrive, so models do not go stale</li>
+          </ul></div>
+      </div>
+      <p class="pnot"><b>What it is not.</b> Not a black box: the variables and errors of every model are reported.</p>
+    </article>
+    <article class="product" id="geo">
+      <div class="ptop">
+        <p class="pidx">02</p>
+        <div>
+          <h2>Geo-targeting</h2>
+          <p class="pq">Where are people in need, how many, and what share should we cover?</p>
+          <p class="psum">Satellite and geospatial maps estimate need in each small area. We calibrate them with household microdata and set the share of each area to cover, the optimal saturation, given the budget.</p>
+        </div>
+      </div>
+      <div class="pgrid">
+        <div class="pbox"><h3>How it is built</h3>
+          <ol>
+            <li>Map need from satellite imagery and geospatial data, at small-area level</li>
+            <li>Calibrate the maps with our household microdata, where maps are weakest: poor rural areas</li>
+            <li>Set the optimal saturation: the share of households to cover in each area</li>
+          </ol></div>
+        <div class="pbox"><h3>How it is validated</h3>
+          <ul>
+            <li>Test against unique census-type data that covers every household</li>
+            <li>Measure the targeting errors of existing maps and methods, and the gap we close</li>
+          </ul></div>
+        <div class="pbox"><h3>How it stays current</h3>
+          <ul>
+            <li>Re-estimate as new imagery and new survey rounds arrive</li>
+          </ul></div>
+      </div>
+      <p class="pnot"><b>What it is not.</b> Not a replacement for household targeting within an area: it decides where, and how much of each area.</p>
+    </article>
+    <article class="product" id="community">
+      <div class="ptop">
+        <p class="pidx">03</p>
+        <div>
+          <h2>Simulated community targeting</h2>
+          <p class="pq">Whom would the community choose?</p>
+          <p class="psum">AI agents reproduce how a community committee ranks households, so local knowledge can scale and be tested before it reaches the field.</p>
+        </div>
+      </div>
+      <div class="pgrid">
+        <div class="pbox"><h3>How it is built</h3>
+          <ol>
+            <li>Learn from transcripts and rankings of real community targeting sessions</li>
+            <li>Simulate committees with AI agents grounded in household data</li>
+          </ol></div>
+        <div class="pbox"><h3>How it is validated</h3>
+          <ul>
+            <li>Benchmark the simulated rankings against real committees from our DRC targeting trial</li>
+          </ul></div>
+        <div class="pbox"><h3>How it stays current</h3>
+          <ul>
+            <li>Update the agents as new sessions are recorded</li>
+          </ul></div>
+      </div>
+      <p class="pnot"><b>What it is not.</b> Not a substitute for communities: it helps test and scale their choices.</p>
+    </article>
+    <article class="product" id="impact">
+      <div class="ptop">
+        <p class="pidx">04</p>
+        <div>
+          <h2>Impact-based targeting</h2>
+          <p class="pq">Who will be hit hardest, who gains most, and who can graduate?</p>
+          <p class="psum">Target where assistance changes the most, not only where need is highest.</p>
+        </div>
+      </div>
+      <div class="pgrid">
+        <div class="pbox"><h3>How it is built</h3>
+          <ol>
+            <li>Shocks: the heterogeneous effects of droughts, conflict and price spikes across settings</li>
+            <li>Programs: heterogeneous treatment effects from impact evaluations</li>
+            <li>Graduation: when more assistance adds little for a household, so it can graduate and the budget can move</li>
+          </ol></div>
+        <div class="pbox"><h3>How it is validated</h3>
+          <ul>
+            <li>Test predicted effects against held-out evaluations and settings</li>
+          </ul></div>
+        <div class="pbox"><h3>How it stays current</h3>
+          <ul>
+            <li>Add each new impact evaluation to the models</li>
+          </ul></div>
+      </div>
+      <p class="pnot"><b>What it is not.</b> Not a promise of impact for any single household: it ranks expected gains.</p>
+    </article>
+    <article class="product" id="forward">
+      <div class="ptop">
+        <p class="pidx">05</p>
+        <div>
+          <h2>Forward-looking targeting</h2>
+          <p class="pq">Who will be in need next, before the shock hits?</p>
+          <p class="psum">High-frequency data track dynamic vulnerability, as households move into and out of need, to target anticipatory action.</p>
+        </div>
+      </div>
+      <div class="pgrid">
+        <div class="pbox"><h3>How it is built</h3>
+          <ol>
+            <li>Track households moving into and out of need with high-frequency data</li>
+            <li>Predict who will fall into need, to act early</li>
+          </ol></div>
+        <div class="pbox"><h3>How it is validated</h3>
+          <ul>
+            <li>Built and tested on publicly available high-frequency data</li>
+            <li>Tested again on unique high-frequency household data from our own programs</li>
+          </ul></div>
+        <div class="pbox"><h3>How it stays current</h3>
+          <ul>
+            <li>Update as each new round of high-frequency data arrives</li>
+          </ul></div>
+      </div>
+      <p class="pnot"><b>What it is not.</b> Not a forecast of shocks: it forecasts which households will be in need.</p>
+    </article>
+  </div>
+  <p class="topic-ev">Evidence: <a href="evidence.html#drc-targeting">DRC targeting trial</a> · <a href="evidence.html#lebanon">Lebanon scale-down trial</a></p>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year"></span> OptimAid</span>
+  </div>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script>
+(function () {
+  const btn = document.querySelector('.dd-btn'), dd = btn.parentElement;
+  const set = open => { dd.classList.toggle('open', open); btn.setAttribute('aria-expanded', open); };
+  btn.addEventListener('click', e => { e.stopPropagation(); set(!dd.classList.contains('open')); });
+  document.addEventListener('click', e => { if (!dd.contains(e.target)) set(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') { set(false); btn.focus(); } });
+})();
+</script>
+</body>
+</html>

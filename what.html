@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OptimAid · What: Transfer design</title>
+<meta name="description" content="How much each household gets, in what form, and what people value, tested before a pilot.">
+<link rel="icon" type="image/svg+xml" href="brand/logo-K.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="brand/logo-K.svg" alt="" width="40" height="40">OptimAid</a>
+    <nav class="nav-links" aria-label="Main">
+      <div class="dd">
+        <button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-solutions" aria-current="page">Solutions <span aria-hidden="true">▾</span></button>
+        <div class="dd-panel" id="dd-solutions">
+          <p class="dd-title">AI for optimizing humanitarian assistance</p>
+          <div class="dd-cols">
+          <div>
+            <p class="dd-q"><a href="who.html">Who · Targeting</a></p>
+            <ul>
+            <li><a href="who.html#data-driven">Data-driven targeting</a></li>
+            <li><a href="who.html#geo">Geo-targeting</a></li>
+            <li><a href="who.html#community">Simulated community targeting</a></li>
+            <li><a href="who.html#impact">Impact-based targeting</a></li>
+            <li><a href="who.html#forward">Forward-looking targeting</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="dd-q"><a href="what.html">What · Transfer design</a></p>
+            <ul>
+            <li><a href="what.html#size">Transfer size</a></li>
+            <li><a href="what.html#modality">Modality</a></li>
+            <li><a href="what.html#preferences">Simulated respondents</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="dd-q"><a href="when.html">When · Timing</a></p>
+            <ul>
+            <li><a href="when.html#timing">Timing</a></li>
+            <li><a href="when.html#frequency">Frequency</a></li>
+            <li><a href="when.html#duration">Duration and exit</a></li>
+            </ul>
+          </div>
+          </div>
+        </div>
+      </div>
+      <a href="data.html">Our data</a>
+      <a href="models.html">Frontier models</a>
+      <a href="evidence.html">Evidence</a>
+      <a href="why.html">Why us</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap">
+  <div class="page-head">
+    <p class="eyebrow">What · Transfer design</p>
+    <h1>How much should they receive, and what?</h1>
+    <p class="lead">How much each household gets, in what form, and what people value, tested before a pilot.</p>
+    <div class="principles"><span>Validation comes first</span><span>Built on crisis-setting microdata</span><span>Tested before it is used</span></div>
+  </div>
+  <div class="products">
+    <article class="product" id="size">
+      <div class="ptop">
+        <p class="pidx">01</p>
+        <div>
+          <h2>Transfer size</h2>
+          <p class="pq">How much should each household receive?</p>
+          <p class="psum">Built on the vulnerability tiers: transfer values set from better estimates of each household's actual gap in needs.</p>
+        </div>
+      </div>
+      <div class="pgrid">
+        <div class="pbox"><h3>How it is built</h3>
+          <ol>
+            <li>Start from vulnerability tiers: how severe the need is</li>
+            <li>Estimate each household's actual gap to a minimum basket of needs with our microdata, not one average per tier</li>
+            <li>Account for the propensity to consume: how much of each extra dollar goes to food and basic needs, by tier</li>
+            <li>Set a value per tier and household size, with economies of scale, that closes the gap</li>
+          </ol></div>
+        <div class="pbox"><h3>How it is validated</h3>
+          <ul>
+            <li>Test estimated gaps against observed consumption</li>
+            <li>Test values against impact evaluations, including our DRC transfer-value trial</li>
+          </ul></div>
+        <div class="pbox"><h3>How it stays current</h3>
+          <ul>
+            <li>Update tiers and values as outcomes change</li>
+          </ul></div>
+      </div>
+      <p class="pnot"><b>What it is not.</b> Not one value for everyone: it follows the tier and the estimated gap.</p>
+    </article>
+    <article class="product" id="modality">
+      <div class="ptop">
+        <p class="pidx">02</p>
+        <div>
+          <h2>Modality</h2>
+          <p class="pq">Cash, vouchers or in-kind, and how to deliver it?</p>
+          <p class="psum">Geospatial market analysis shows where cash can be absorbed; simulated respondents show which modality and channel households prefer.</p>
+        </div>
+      </div>
+      <div class="pgrid">
+        <div class="pbox"><h3>How it is built</h3>
+          <ol>
+            <li>Map markets: imagery of informal markets, mobility data and road access</li>
+            <li>Check capacity: price series and trader data test whether markets can absorb cash</li>
+            <li>Simulate preferences: simulated respondents test which modality and channel households prefer, and how they would use it</li>
+            <li>Choose by area: cash, vouchers or in-kind, and the delivery channel</li>
+          </ol></div>
+        <div class="pbox"><h3>How it is validated</h3>
+          <ul>
+            <li>Test against trials that compared modalities, including our DRC cash versus in-kind trial</li>
+            <li>Compare simulated preferences with our choice experiments</li>
+          </ul></div>
+        <div class="pbox"><h3>How it stays current</h3>
+          <ul>
+            <li>Monitor prices after transfers start, and update as markets change</li>
+          </ul></div>
+      </div>
+      <p class="pnot"><b>What it is not.</b> Not a fixed rule: the best modality differs by place, over time and with what people prefer.</p>
+    </article>
+    <article class="product" id="preferences">
+      <div class="ptop">
+        <p class="pidx">03</p>
+        <div>
+          <h2>Simulated respondents</h2>
+          <p class="pq">What do people value, and how will they respond?</p>
+          <p class="psum">AI agents grounded in household survey data, used to pressure-test policy and intervention designs before a pilot.</p>
+        </div>
+      </div>
+      <div class="pgrid">
+        <div class="pbox"><h3>How it is built</h3>
+          <ol>
+            <li>Ground agents in household survey data, such as the World Bank's LSMS, and our choice experiments</li>
+            <li>Pressure-test designs: transfer size, modality and channel, recipient and timing</li>
+            <li>Build on Stanford's generative agents and recent work fine-tuning language models to predict behavior in social science experiments</li>
+          </ol></div>
+        <div class="pbox"><h3>How it is validated</h3>
+          <ul>
+            <li>Check whether agents predict survey responses they have not seen</li>
+            <li>Compare against our choice experiments in DRC and Afghanistan</li>
+          </ul></div>
+        <div class="pbox"><h3>How it stays current</h3>
+          <ul>
+            <li>Re-ground the agents as new survey rounds arrive</li>
+          </ul></div>
+      </div>
+      <p class="pnot"><b>What it is not.</b> Not causal evidence: it screens designs before a pilot, it does not replace one.</p>
+    </article>
+  </div>
+  <p class="topic-ev">Evidence: <a href="evidence.html#drc-transfer-value">DRC transfer value</a> · <a href="evidence.html#dce-drc-afg">Preferences in DRC and Afghanistan</a> · <a href="evidence.html#dce-gender">Intra-household preferences</a></p>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year"></span> OptimAid</span>
+  </div>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script>
+(function () {
+  const btn = document.querySelector('.dd-btn'), dd = btn.parentElement;
+  const set = open => { dd.classList.toggle('open', open); btn.setAttribute('aria-expanded', open); };
+  btn.addEventListener('click', e => { e.stopPropagation(); set(!dd.classList.contains('open')); });
+  document.addEventListener('click', e => { if (!dd.contains(e.target)) set(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') { set(false); btn.focus(); } });
+})();
+</script>
+</body>
+</html>

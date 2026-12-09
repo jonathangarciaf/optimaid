@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OptimAid · Why us</title>
+<meta name="description" content="Three advantages that compound: together they let us design, target and test assistance faster and at lower cost, so savings reach more people.">
+<link rel="icon" type="image/svg+xml" href="brand/logo-K.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="brand/logo-K.svg" alt="" width="40" height="40">OptimAid</a>
+    <nav class="nav-links" aria-label="Main">
+      <div class="dd">
+        <button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-solutions">Solutions <span aria-hidden="true">▾</span></button>
+        <div class="dd-panel" id="dd-solutions">
+          <p class="dd-title">AI for optimizing humanitarian assistance</p>
+          <div class="dd-cols">
+          <div>
+            <p class="dd-q"><a href="who.html">Who · Targeting</a></p>
+            <ul>
+            <li><a href="who.html#data-driven">Data-driven targeting</a></li>
+            <li><a href="who.html#geo">Geo-targeting</a></li>
+            <li><a href="who.html#community">Simulated community targeting</a></li>
+            <li><a href="who.html#impact">Impact-based targeting</a></li>
+            <li><a href="who.html#forward">Forward-looking targeting</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="dd-q"><a href="what.html">What · Transfer design</a></p>
+            <ul>
+            <li><a href="what.html#size">Transfer size</a></li>
+            <li><a href="what.html#modality">Modality</a></li>
+            <li><a href="what.html#preferences">Simulated respondents</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="dd-q"><a href="when.html">When · Timing</a></p>
+            <ul>
+            <li><a href="when.html#timing">Timing</a></li>
+            <li><a href="when.html#frequency">Frequency</a></li>
+            <li><a href="when.html#duration">Duration and exit</a></li>
+            </ul>
+          </div>
+          </div>
+        </div>
+      </div>
+      <a href="data.html">Our data</a>
+      <a href="models.html">Frontier models</a>
+      <a href="evidence.html">Evidence</a>
+      <a href="why.html" aria-current="page">Why us</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap">
+  <div class="page-head">
+    <p class="eyebrow">Why us</p>
+    <h1>Data, expertise and methods, combined in one place</h1>
+    <p class="lead">Three advantages that compound: together they let us design, target and test assistance faster and at lower cost, so savings reach more people.</p>
+  </div>
+  <div class="products">
+    <article class="product">
+      <div class="ptop">
+        <p class="pidx">01</p>
+        <div>
+          <h2>The largest collection of crisis-setting microdata</h2>
+          <p class="pq">Data no one else has in one place.</p>
+          <p class="psum">Household microdata from our partners, our own studies and free public sources, harmonized into one repository.</p>
+        </div>
+      </div>
+      <div class="pgrid">
+        <div class="pbox"><h3>See</h3>
+          <ul>
+            <li><a href="data.html">Our data</a></li>
+          </ul></div>
+      </div>
+    </article>
+    <article class="product">
+      <div class="ptop">
+        <p class="pidx">02</p>
+        <div>
+          <h2>World-class expertise</h2>
+          <p class="pq">Years in the field.</p>
+          <p class="psum">Food security, conflict, and the design and targeting of humanitarian assistance, from impact evaluations run with WFP, FAO, IFAD and the World Bank.</p>
+        </div>
+      </div>
+      <div class="pgrid">
+        <div class="pbox"><h3>See</h3>
+          <ul>
+            <li><a href="evidence.html">Evidence</a></li>
+          </ul></div>
+      </div>
+      <div class="founders">
+        <div class="founder"><div class="photo" aria-hidden="true"></div><div><p class="fr">Co-founder</p><h3>Name to be added</h3><p>Role and short bio to be added.</p></div></div>
+        <div class="founder"><div class="photo" aria-hidden="true"></div><div><p class="fr">Co-founder</p><h3>Name to be added</h3><p>Role and short bio to be added.</p></div></div>
+      </div>
+    </article>
+    <article class="product">
+      <div class="ptop">
+        <p class="pidx">03</p>
+        <div>
+          <h2>Frontier methods, for prediction and evaluation</h2>
+          <p class="pq">Every recommendation is tested.</p>
+          <p class="psum">Models that predict who needs what, and rigorous evaluation that tests whether it worked.</p>
+        </div>
+      </div>
+      <div class="pgrid">
+        <div class="pbox"><h3>See</h3>
+          <ul>
+            <li><a href="models.html">Frontier models</a></li>
+          </ul></div>
+      </div>
+    </article>
+  </div>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year"></span> OptimAid</span>
+  </div>
+</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+<script>
+(function () {
+  const btn = document.querySelector('.dd-btn'), dd = btn.parentElement;
+  const set = open => { dd.classList.toggle('open', open); btn.setAttribute('aria-expanded', open); };
+  btn.addEventListener('click', e => { e.stopPropagation(); set(!dd.classList.contains('open')); });
+  document.addEventListener('click', e => { if (!dd.contains(e.target)) set(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') { set(false); btn.focus(); } });
+})();
+</script>
+</body>
+</html>
