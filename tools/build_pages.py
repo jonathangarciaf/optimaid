@@ -124,7 +124,7 @@ def header(current):
     cur = lambda f: ' aria-current="page"' if current == f else ""
     return f'''<header class="nav">
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="brand/logo.png" alt="" width="48" height="48">OptimAid</a>
+    <a class="brand" href="index.html"><img src="brand/logo-v4.png" alt="" width="48" height="48">OptimAid</a>
     <nav class="nav-links" aria-label="Main">
       <div class="dd">
         <button type="button" class="dd-btn" aria-expanded="false" aria-controls="dd-solutions"{sol_cur}>Solutions <span aria-hidden="true">▾</span></button>
@@ -373,7 +373,7 @@ def main():
     for f in ROOT.glob("*.html"):  # favicon on every page
         t = f.read_text(encoding="utf-8")
         if 'rel="icon"' not in t:
-            f.write_text(t.replace('<link rel="stylesheet" href="styles.css">', '<link rel="icon" type="image/png" href="brand/favicon.png">\n<link rel="stylesheet" href="styles.css">', 1), encoding="utf-8")
+            f.write_text(t.replace('<link rel="stylesheet" href="styles.css">', '<link rel="icon" type="image/png" href="brand/favicon-v4.png">\n<link rel="stylesheet" href="styles.css">', 1), encoding="utf-8")
     for name in ("index.html", "evidence.html"):
         p = ROOT / name
         s = p.read_text(encoding="utf-8")
