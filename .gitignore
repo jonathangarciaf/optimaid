@@ -3,3 +3,4 @@ brand/logos.html
 brand/logo-*.svg
 !brand/logo-K.svg
 styles.prev.css
+__pycache__/
