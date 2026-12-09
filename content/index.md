@@ -29,10 +29,10 @@ The problem
 Growing needs. Limited funding. Every decision matters.
 
 <!-- @7 p -->
-Humanitarian appeals have more than doubled in a decade, while the share funded fell to its lowest level in 2025. Meeting more needs with fewer resources requires better decisions about who receives assistance, what they receive, and when.
+Humanitarian appeals have more than doubled in a decade, and in 2025 the funding gap reached 65% of requirements, the largest of the decade. Meeting more needs with fewer resources requires better decisions about who receives assistance, what they receive, and when.
 
 <!-- @8 p -->
-<span><i style="background:#0A5A47"></i>Funded</span><span><i style="background:#D94636"></i>Unmet requirement</span><span style="color:#4D4D4D">Hover or focus a bar for figures</span>
+<span><i style="background:#0A5A47"></i>Funded</span><span><i style="background:#D94636"></i>Unmet requirement</span><span style="color:#4D4D4D">% = share unmet · hover or focus a bar for figures</span>
 
 <!-- @9 summary -->
 Show the data as a table
@@ -47,7 +47,7 @@ Required ($bn)
 Funded ($bn)
 
 <!-- @13 th -->
-Funded (%)
+Unmet (%)
 
 <!-- @14 td -->
 2016
@@ -59,7 +59,7 @@ Funded (%)
 12.4
 
 <!-- @17 td -->
-60
+40
 
 <!-- @18 td -->
 2017
@@ -71,7 +71,7 @@ Funded (%)
 15.2
 
 <!-- @21 td -->
-60
+40
 
 <!-- @22 td -->
 2018
@@ -83,7 +83,7 @@ Funded (%)
 16.2
 
 <!-- @25 td -->
-61
+39
 
 <!-- @26 td -->
 2019
@@ -95,7 +95,7 @@ Funded (%)
 17.9
 
 <!-- @29 td -->
-64
+36
 
 <!-- @30 td -->
 2020
@@ -107,7 +107,7 @@ Funded (%)
 19.5
 
 <!-- @33 td -->
-51
+49
 
 <!-- @34 td -->
 2021
@@ -119,7 +119,7 @@ Funded (%)
 20.1
 
 <!-- @37 td -->
-53
+47
 
 <!-- @38 td -->
 2022
@@ -131,7 +131,7 @@ Funded (%)
 30.5
 
 <!-- @41 td -->
-59
+41
 
 <!-- @42 td -->
 2023
@@ -143,7 +143,7 @@ Funded (%)
 25.2
 
 <!-- @45 td -->
-45
+55
 
 <!-- @46 td -->
 2024
@@ -167,7 +167,7 @@ Funded (%)
 16.1
 
 <!-- @53 td -->
-35
+65
 
 <!-- @54 p -->
 $45.5bn
@@ -176,10 +176,10 @@ $45.5bn
 required by UN-coordinated appeals in 2025, 2.2× the 2016 level
 
 <!-- @56 p -->
-35%
+65%
 
 <!-- @57 p -->
-funded, the lowest share of the decade
+unmet, the largest gap of the decade (40% in 2016)
 
 <!-- @58 p -->
 $29.4bn
