@@ -230,7 +230,7 @@ def page(t):
 
 FOUNDERS = """
       <div class="founders">
-        <div class="founder"><div class="photo initials" aria-hidden="true">TB</div><div><p class="fr">Co-founder</p><h3>Tilman Brück</h3><p>Professor of Economic Development and Food Security at Humboldt-University of Berlin and director of the Zero Hunger Lab. Founder and director of ISDC, the International Security and Development Center. He has led many impact evaluations in conflict-affected and humanitarian settings, co-founded the Households in Conflict Network, and advises FAO, IFAD and WFP. DPhil in economics, University of Oxford.</p></div></div>
+        <div class="founder"><img class="photo" src="brand/tilman.jpg" alt="Tilman Brück" width="72" height="72"><div><p class="fr">Co-founder</p><h3>Tilman Brück</h3><p>Professor of Economic Development and Food Security at Humboldt-University of Berlin and director of the Zero Hunger Lab. Founder and director of ISDC, the International Security and Development Center. He has led many impact evaluations in conflict-affected and humanitarian settings, co-founded the Households in Conflict Network, and advises FAO, IFAD and WFP. DPhil in economics, University of Oxford.</p></div></div>
         <div class="founder"><img class="photo" src="brand/jonathan.jpg" alt="Jonathan García Fuentes" width="72" height="72"><div><p class="fr">Co-founder</p><h3>Jonathan García Fuentes</h3><p>Development economist working on food security, conflict and humanitarian food assistance. Ph.D. researcher at Humboldt-University of Berlin, Research Fellow at the Zero Hunger Lab, and affiliated researcher at ISDC and CIDER, Cornell University. Before his Ph.D., he worked for the World Food Programme in Nicaragua, Mozambique and Sudan, and in its regional offices in Panama and Johannesburg.</p></div></div>
       </div>"""
 
@@ -289,11 +289,11 @@ PAGES = [
          [("Used for", ["Data-driven and geo-targeting", "Gap estimates for transfer size", "Forecasts of nutrition and food insecurity"]),
           ("How it is validated", ["Tested on held-out households, areas and countries", "Inclusion and exclusion errors reported"]),
           ("Built on", ["Frontier machine learning, trained on crisis-setting microdata"])]),
-        ("02", "Simulation", "How would people and communities respond?",
-         "AI agents grounded in household survey data simulate respondents and community committees.",
-         [("Used for", ["Simulated community targeting", "Simulated respondents to pressure-test designs"]),
+        ("02", "Simulation", "How would people, communities and budgets respond?",
+         "AI agents grounded in household survey data simulate respondents and community committees. Welfare and cost simulations, trained on our impact and costing data, project what each allocation would achieve and what it would cost.",
+         [("Used for", ["Simulated community targeting", "Simulated respondents to pressure-test designs", "Welfare and cost of alternative allocations, for budget optimization"]),
           ("How it is validated", ["Agents must predict responses they have not seen", "Benchmarked against real committees and choice experiments"]),
-          ("Built on", ["Generative agents and language models fine-tuned to predict behavior"])],
+          ("Built on", ["Generative agents and language models fine-tuned to predict behavior", "Impact evaluations and programme costing data"])],
          "<b>What it is not.</b> Causal evidence: simulation screens designs before a pilot, it does not replace one."),
         ("03", "Causal learning", "Where does assistance change the most?",
          "Heterogeneous treatment effects from impact evaluations show who gains most, how impacts fade, and when households can graduate.",
